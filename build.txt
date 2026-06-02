@@ -1,0 +1,123 @@
+[  0%] Built target QUICKFIX_HEADERS_COPY
+[  0%] Built target QUICKFIX_ALLOCATOR_HEADERS_COPY
+[  1%] Building CXX object src/C++/CMakeFiles/quickfix.dir/Acceptor.cpp.o
+[  2%] Building CXX object src/C++/CMakeFiles/quickfix.dir/DataDictionary.cpp.o
+[  3%] Building CXX object src/C++/CMakeFiles/quickfix.dir/DataDictionaryProvider.cpp.o
+[  4%] Building CXX object src/C++/CMakeFiles/quickfix.dir/Dictionary.cpp.o
+[  5%] Building CXX object src/C++/CMakeFiles/quickfix.dir/FieldConvertors.cpp.o
+[  6%] Building CXX object src/C++/CMakeFiles/quickfix.dir/FieldMap.cpp.o
+[  7%] Building CXX object src/C++/CMakeFiles/quickfix.dir/FieldTypes.cpp.o
+[  8%] Building CXX object src/C++/CMakeFiles/quickfix.dir/FileLog.cpp.o
+[  9%] Building CXX object src/C++/CMakeFiles/quickfix.dir/FileStore.cpp.o
+[ 10%] Building CXX object src/C++/CMakeFiles/quickfix.dir/Group.cpp.o
+[ 11%] Building CXX object src/C++/CMakeFiles/quickfix.dir/HostDetailsProvider.cpp.o
+[ 12%] Building CXX object src/C++/CMakeFiles/quickfix.dir/HttpConnection.cpp.o
+[ 13%] Building CXX object src/C++/CMakeFiles/quickfix.dir/HttpMessage.cpp.o
+[ 13%] Building CXX object src/C++/CMakeFiles/quickfix.dir/HttpParser.cpp.o
+[ 14%] Building CXX object src/C++/CMakeFiles/quickfix.dir/HttpServer.cpp.o
+[ 15%] Building CXX object src/C++/CMakeFiles/quickfix.dir/Initiator.cpp.o
+[ 16%] Building CXX object src/C++/CMakeFiles/quickfix.dir/Log.cpp.o
+[ 17%] Building CXX object src/C++/CMakeFiles/quickfix.dir/Message.cpp.o
+[ 18%] Building CXX object src/C++/CMakeFiles/quickfix.dir/MessageSorters.cpp.o
+[ 19%] Building CXX object src/C++/CMakeFiles/quickfix.dir/MessageStore.cpp.o
+[ 20%] Building CXX object src/C++/CMakeFiles/quickfix.dir/MySQLLog.cpp.o
+[ 21%] Building CXX object src/C++/CMakeFiles/quickfix.dir/MySQLStore.cpp.o
+[ 22%] Building CXX object src/C++/CMakeFiles/quickfix.dir/NullStore.cpp.o
+[ 23%] Building CXX object src/C++/CMakeFiles/quickfix.dir/OdbcLog.cpp.o
+[ 24%] Building CXX object src/C++/CMakeFiles/quickfix.dir/OdbcStore.cpp.o
+[ 25%] Building CXX object src/C++/CMakeFiles/quickfix.dir/Parser.cpp.o
+[ 25%] Building CXX object src/C++/CMakeFiles/quickfix.dir/PostgreSQLLog.cpp.o
+[ 26%] Building CXX object src/C++/CMakeFiles/quickfix.dir/PostgreSQLStore.cpp.o
+[ 27%] Building CXX object src/C++/CMakeFiles/quickfix.dir/pugixml.cpp.o
+[ 28%] Building CXX object src/C++/CMakeFiles/quickfix.dir/PUGIXML_DOMDocument.cpp.o
+[ 29%] Building CXX object src/C++/CMakeFiles/quickfix.dir/Session.cpp.o
+[ 30%] Building CXX object src/C++/CMakeFiles/quickfix.dir/SessionFactory.cpp.o
+[ 31%] Building CXX object src/C++/CMakeFiles/quickfix.dir/SessionSettings.cpp.o
+[ 32%] Building CXX object src/C++/CMakeFiles/quickfix.dir/Settings.cpp.o
+[ 33%] Building CXX object src/C++/CMakeFiles/quickfix.dir/SocketAcceptor.cpp.o
+[ 34%] Building CXX object src/C++/CMakeFiles/quickfix.dir/SocketConnection.cpp.o
+[ 35%] Building CXX object src/C++/CMakeFiles/quickfix.dir/SocketConnector.cpp.o
+[ 36%] Building CXX object src/C++/CMakeFiles/quickfix.dir/SocketInitiator.cpp.o
+[ 37%] Building CXX object src/C++/CMakeFiles/quickfix.dir/SocketServer.cpp.o
+[ 38%] Building CXX object src/C++/CMakeFiles/quickfix.dir/stdafx.cpp.o
+[ 38%] Building CXX object src/C++/CMakeFiles/quickfix.dir/ThreadedSocketAcceptor.cpp.o
+[ 39%] Building CXX object src/C++/CMakeFiles/quickfix.dir/ThreadedSocketConnection.cpp.o
+[ 40%] Building CXX object src/C++/CMakeFiles/quickfix.dir/ThreadedSocketInitiator.cpp.o
+[ 41%] Building CXX object src/C++/CMakeFiles/quickfix.dir/TimeRange.cpp.o
+[ 42%] Building CXX object src/C++/CMakeFiles/quickfix.dir/Utility.cpp.o
+[ 43%] Building CXX object src/C++/CMakeFiles/quickfix.dir/SocketMonitor_UNIX.cpp.o
+[ 44%] Linking CXX shared library /home/apkent/rk1_fin/lib/libquickfix.so
+[ 44%] Built target quickfix
+[ 44%] Building CXX object src/CMakeFiles/at.dir/at.cpp.o
+[ 45%] Building C object src/CMakeFiles/at.dir/getopt.c.o
+[ 46%] Linking CXX executable /home/apkent/rk1_fin/lib/at
+[ 46%] Built target at
+[ 46%] Built target at_target
+[ 47%] Building CXX object src/CMakeFiles/pt.dir/pt.cpp.o
+[ 48%] Building CXX object src/CMakeFiles/pt.dir/C++/test/catch_amalgamated.cpp.o
+[ 49%] Building CXX object src/CMakeFiles/pt.dir/C++/test/TestHelper.cpp.o
+[ 49%] Linking CXX executable /home/apkent/rk1_fin/lib/pt
+[ 49%] Built target pt
+[ 49%] Built target pt_target
+[ 50%] Building CXX object src/C++/test/CMakeFiles/ut.dir/ut.cpp.o
+[ 51%] Building CXX object src/C++/test/CMakeFiles/ut.dir/catch_amalgamated.cpp.o
+[ 52%] Building CXX object src/C++/test/CMakeFiles/ut.dir/DataDictionaryTestCase.cpp.o
+[ 52%] Building CXX object src/C++/test/CMakeFiles/ut.dir/DictionaryTestCase.cpp.o
+[ 53%] Building CXX object src/C++/test/CMakeFiles/ut.dir/FieldBaseTestCase.cpp.o
+[ 54%] Building CXX object src/C++/test/CMakeFiles/ut.dir/FieldConvertorsTestCase.cpp.o
+[ 55%] Building CXX object src/C++/test/CMakeFiles/ut.dir/FieldMapTestCase.cpp.o
+[ 56%] Building CXX object src/C++/test/CMakeFiles/ut.dir/FieldTypesTestCase.cpp.o
+[ 57%] Building CXX object src/C++/test/CMakeFiles/ut.dir/FileLogTestCase.cpp.o
+[ 58%] Building CXX object src/C++/test/CMakeFiles/ut.dir/FileStoreFactoryTestCase.cpp.o
+[ 59%] Building CXX object src/C++/test/CMakeFiles/ut.dir/FileStoreTestCase.cpp.o
+[ 60%] Building CXX object src/C++/test/CMakeFiles/ut.dir/FileUtilitiesTestCase.cpp.o
+[ 61%] Building CXX object src/C++/test/CMakeFiles/ut.dir/GroupTestCase.cpp.o
+[ 62%] Building CXX object src/C++/test/CMakeFiles/ut.dir/HostDetailsProviderTestCase.cpp.o
+[ 63%] Building CXX object src/C++/test/CMakeFiles/ut.dir/HttpMessageTestCase.cpp.o
+[ 64%] Building CXX object src/C++/test/CMakeFiles/ut.dir/HttpParserTestCase.cpp.o
+[ 65%] Building CXX object src/C++/test/CMakeFiles/ut.dir/MemoryStoreTestCase.cpp.o
+[ 65%] Building CXX object src/C++/test/CMakeFiles/ut.dir/MessageSortersTestCase.cpp.o
+[ 66%] Building CXX object src/C++/test/CMakeFiles/ut.dir/MessagesTestCase.cpp.o
+[ 67%] Building CXX object src/C++/test/CMakeFiles/ut.dir/MySQLStoreTestCase.cpp.o
+[ 68%] Building CXX object src/C++/test/CMakeFiles/ut.dir/NullStoreTestCase.cpp.o
+[ 69%] Building CXX object src/C++/test/CMakeFiles/ut.dir/OdbcStoreTestCase.cpp.o
+[ 70%] Building CXX object src/C++/test/CMakeFiles/ut.dir/ParserTestCase.cpp.o
+[ 71%] Building CXX object src/C++/test/CMakeFiles/ut.dir/PostgreSQLStoreTestCase.cpp.o
+[ 72%] Building CXX object src/C++/test/CMakeFiles/ut.dir/SessionFactoryTestCase.cpp.o
+[ 73%] Building CXX object src/C++/test/CMakeFiles/ut.dir/SessionIDTestCase.cpp.o
+[ 74%] Building CXX object src/C++/test/CMakeFiles/ut.dir/SessionSettingsTestCase.cpp.o
+[ 75%] Building CXX object src/C++/test/CMakeFiles/ut.dir/SessionStateTestCase.cpp.o
+[ 76%] Building CXX object src/C++/test/CMakeFiles/ut.dir/SessionTestCase.cpp.o
+[ 77%] Building CXX object src/C++/test/CMakeFiles/ut.dir/SettingsTestCase.cpp.o
+[ 77%] Building CXX object src/C++/test/CMakeFiles/ut.dir/SharedArrayTestCase.cpp.o
+[ 78%] Building CXX object src/C++/test/CMakeFiles/ut.dir/SocketAcceptorTestCase.cpp.o
+[ 79%] Building CXX object src/C++/test/CMakeFiles/ut.dir/SocketConnectionTestCase.cpp.o
+[ 80%] Building CXX object src/C++/test/CMakeFiles/ut.dir/SocketConnectorTestCase.cpp.o
+[ 81%] Building CXX object src/C++/test/CMakeFiles/ut.dir/SocketMonitorTestCase.cpp.o
+[ 82%] Building CXX object src/C++/test/CMakeFiles/ut.dir/SocketServerTestCase.cpp.o
+[ 83%] Building CXX object src/C++/test/CMakeFiles/ut.dir/StringUtilitiesTestCase.cpp.o
+[ 84%] Building CXX object src/C++/test/CMakeFiles/ut.dir/TestHelper.cpp.o
+[ 85%] Building CXX object src/C++/test/CMakeFiles/ut.dir/TimeRangeTestCase.cpp.o
+[ 86%] Building CXX object src/C++/test/CMakeFiles/ut.dir/UtcTimeOnlyTestCase.cpp.o
+[ 87%] Building CXX object src/C++/test/CMakeFiles/ut.dir/UtcTimeStampTestCase.cpp.o
+[ 88%] Building CXX object src/C++/test/CMakeFiles/ut.dir/UtilityTestCase.cpp.o
+[ 89%] Building CXX object src/C++/test/CMakeFiles/ut.dir/UtilitySSLTestCase.cpp.o
+[ 90%] Linking CXX executable /home/apkent/rk1_fin/lib/ut
+[ 90%] Built target ut
+[ 90%] Built target ut_target
+[ 91%] Building CXX object examples/executor/C++/CMakeFiles/executor.dir/Application.cpp.o
+[ 92%] Building CXX object examples/executor/C++/CMakeFiles/executor.dir/executor.cpp.o
+[ 93%] Linking CXX executable /home/apkent/rk1_fin/lib/executor
+[ 93%] Built target executor
+[ 93%] Built target executor_target
+[ 94%] Building CXX object examples/tradeclient/CMakeFiles/tradeclient.dir/Application.cpp.o
+[ 95%] Building CXX object examples/tradeclient/CMakeFiles/tradeclient.dir/tradeclient.cpp.o
+[ 96%] Linking CXX executable /home/apkent/rk1_fin/lib/tradeclient
+[ 96%] Built target tradeclient
+[ 96%] Built target tradeclient_target
+[ 97%] Building CXX object examples/ordermatch/CMakeFiles/ordermatch.dir/Application.cpp.o
+[ 98%] Building CXX object examples/ordermatch/CMakeFiles/ordermatch.dir/Market.cpp.o
+[ 99%] Building CXX object examples/ordermatch/CMakeFiles/ordermatch.dir/ordermatch.cpp.o
+[100%] Linking CXX executable /home/apkent/rk1_fin/lib/ordermatch
+[100%] Built target ordermatch
+[100%] Built target ordermatch_target
